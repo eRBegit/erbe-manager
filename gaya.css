@@ -1,0 +1,32 @@
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.65 "Segoe UI",system-ui,sans-serif;color:#231919;background:#faf1e1}
+h1,h2,h3{font-family:"Sitka Display",Constantia,Georgia,serif;font-weight:600;line-height:1.12;text-wrap:balance}
+a{color:#7b0b24;text-underline-offset:3px}
+:focus-visible{outline:3px solid #7b0b24;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;padding:14px clamp(18px,5vw,72px);background:#231919}
+nav a{color:#f2dbb4;text-decoration:none;padding:6px 0}
+nav a:first-child{display:flex;gap:10px;align-items:center;font-weight:600;margin-right:auto}
+nav img{width:30px;height:30px}
+.atas{background:radial-gradient(120% 160% at 85% -20%,#a01b3a 0,#7b0b24 45%,#5e121e 100%);color:#f2dbb4;padding:clamp(48px,9vw,110px) clamp(18px,5vw,72px)}
+.atas h1{font-size:clamp(38px,6.4vw,78px);max-width:15ch;letter-spacing:-.015em}
+.atas p{font-size:20px;max-width:56ch;margin:22px 0 30px}
+.atas :focus-visible{outline-color:#fff}
+.tombol{display:inline-block;background:#edc86a;color:#231919;font-weight:600;padding:13px 24px;border-radius:8px;text-decoration:none}
+.tombol:hover{background:#fff}
+.atas small{display:block;margin-top:14px;font-size:15px}
+main{padding:clamp(40px,6vw,76px) clamp(18px,5vw,72px)}
+main h2{font-size:clamp(27px,3.4vw,38px);margin-bottom:16px}
+section+section{margin-top:clamp(40px,6vw,72px)}
+.fitur{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 40px}
+.fitur h3{font-size:22px;margin-bottom:6px}
+.fitur div{border-top:1px solid #c9a24a;padding-top:16px}
+.teks{max-width:70ch}
+.teks h1{font-size:clamp(34px,5vw,52px);margin-bottom:8px}
+.teks h2{font-size:26px;margin:36px 0 10px}
+.teks p,.teks ul,.teks ol{margin-bottom:14px}
+.teks ul,.teks ol{padding-left:24px}
+.teks li{margin-bottom:6px}
+hr{border:0;border-top:1px solid #c9a24a;margin:56px 0}
+footer{padding:28px clamp(18px,5vw,72px);background:#231919;color:#f2dbb4;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px}
+footer a{color:#edc86a}
